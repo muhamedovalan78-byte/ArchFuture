@@ -1,0 +1,18 @@
+ARCHFUTURE.COM — DOMAIN & LAUNCH GUIDE
+=======================================
+
+Chosen domain: archfuture.com
+
+Important:
+- This package does not register or purchase the domain.
+- Check availability at an accredited domain registrar before paying.
+- If the domain is available, register it in your own account and enable auto-renewal + two-factor authentication.
+- To publish: choose a hosting provider, upload the contents of this folder (not the ZIP itself) to the site's public web root, and connect the domain using the DNS records supplied by the host.
+- Enable HTTPS/SSL in the hosting dashboard.
+- Test the site on desktop and mobile after DNS propagation.
+
+Before launch:
+1. Replace portfolio reference images with your own approved projects.
+2. Add official Instagram and business email links if desired.
+3. Confirm the studio location and all public contact details.
+4. Add privacy/cookie notices if analytics, forms, or tracking are introduced.

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="ArchFuture — архитектурное бюро. Архитектурное проектирование, частные дома, экстерьер и интерьер.">
+  <title>ArchFuture — The Architecture of the Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="header">
+      <a class="brand" href="#home" aria-label="ArchFuture home">
+        <img src="assets/archfuture-logo.png" alt="ArchFuture AF logo">
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#about" data-i18n="navAbout">О бюро</a>
+        <a href="#services" data-i18n="navServices">Услуги</a>
+        <a href="#projects" data-i18n="navProjects">Проекты</a>
+        <a href="#contact" data-i18n="navContact">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-switch" id="langSwitch" type="button" aria-label="Switch language">EN</button>
+        <a class="header-cta" href="#contact" data-i18n="discuss">Обсудить проект <span>↗</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-image"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">АРХИТЕКТУРНОЕ БЮРО · SAMARKAND</span></p>
+          <h1>THE<br><em>ARCHITECTURE</em><br>OF THE FUTURE<span class="period">.</span></h1>
+          <div class="hero-bottom">
+            <p data-i18n="heroText">Создаём пространства, в которых эстетика, функциональность и технологии становятся единым целым.</p>
+            <a class="round-link" href="#projects" aria-label="Explore projects">↓</a>
+          </div>
+        </div>
+        <div class="hero-index">AF — 001 <span></span> EST. 2026</div>
+        <div class="vertical-note" data-i18n="heroNote">ФОРМА · ПРОСТРАНСТВО · БУДУЩЕЕ</div>
+      </section>
+
+      <section class="intro section" id="about">
+        <div class="section-kicker"><span>01</span><span data-i18n="aboutKicker">О БЮРО</span></div>
+        <div class="intro-grid">
+          <h2 data-i18n="aboutTitle">Архитектура —<br>это больше, чем<br><span>здания.</span></h2>
+          <div class="intro-copy">
+            <p data-i18n="aboutText">ArchFuture — архитектурное бюро, ориентированное на создание современной и выразительной среды. Мы объединяем архитектурную мысль, точность проектирования и внимание к каждой детали.</p>
+            <div class="signature">
+              <div class="signature-line"></div>
+              <div><strong>Alan</strong><small data-i18n="founder">Founder · Lead Architect</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="section-kicker"><span>02</span><span data-i18n="servicesKicker">ЧТО МЫ ДЕЛАЕМ</span></div>
+        <div class="section-heading">
+          <h2 data-i18n="servicesTitle">От идеи<br>до <span>реальности.</span></h2>
+          <p data-i18n="servicesLead">Комплексный подход к проектированию — от первой концепции до целостного архитектурного образа.</p>
+        </div>
+        <div class="service-list">
+          <article class="service-item"><span>01</span><h3 data-i18n="service1">Архитектурное проектирование</h3><b>↗</b></article>
+          <article class="service-item"><span>02</span><h3 data-i18n="service2">Проекты частных домов</h3><b>↗</b></article>
+          <article class="service-item"><span>03</span><h3 data-i18n="service3">Экстерьерный дизайн</h3><b>↗</b></article>
+          <article class="service-item"><span>04</span><h3 data-i18n="service4">Интерьерный дизайн</h3><b>↗</b></article>
+          <article class="service-item"><span>05</span><h3 data-i18n="service5">Архитектурные решения</h3><b>↗</b></article>
+        </div>
+      </section>
+
+      <section class="projects section" id="projects">
+        <div class="section-kicker"><span>03</span><span data-i18n="projectsKicker">ИЗБРАННЫЕ ПРОЕКТЫ</span></div>
+        <div class="projects-heading">
+          <h2 data-i18n="projectsTitle">Пространства<br>с <span>характером.</span></h2>
+          <p data-i18n="projectsLead">Каждый проект начинается с идеи и развивается вокруг образа жизни, контекста и индивидуальности.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-large">
+            <div class="project-photo photo-villa"><span class="project-number">AF / 01</span><span class="project-arrow">↗</span></div>
+            <div class="project-meta"><div><h3 data-i18n="projectVilla">Частная резиденция</h3><p data-i18n="projectVillaType">Архитектура · Экстерьер</p></div><span>2026</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-photo photo-residence"><span class="project-number">AF / 02</span><span class="project-arrow">↗</span></div>
+            <div class="project-meta"><div><h3 data-i18n="projectResidence">Современная резиденция</h3><p data-i18n="projectResidenceType">Архитектурная концепция</p></div><span>2026</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-photo photo-interior"><span class="project-number">AF / 03</span><span class="project-arrow">↗</span></div>
+            <div class="project-meta"><div><h3 data-i18n="projectInterior">Минималистичный интерьер</h3><p data-i18n="projectInteriorType">Интерьер · Дизайн</p></div><span>2026</span></div>
+          </article>
+        </div>
+        <p class="portfolio-note" data-i18n="portfolioNote">Изображения представлены как визуальные референсы. Замените их фотографиями и рендерами реализованных проектов бюро.</p>
+      </section>
+
+      <section class="manifesto">
+        <div class="manifesto-bg"></div>
+        <div class="manifesto-content">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="manifestoKicker">НАШ ПОДХОД</span></p>
+          <h2 data-i18n="manifestoTitle">Ощутите<br><em>будущее.</em></h2>
+          <p data-i18n="manifestoText">Мы проектируем не просто объекты. Мы формируем впечатления, сценарии жизни и пространства, которые остаются актуальными.</p>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="section-kicker"><span>04</span><span data-i18n="contactKicker">СВЯЗАТЬСЯ С НАМИ</span></div>
+        <div class="contact-grid">
+          <div><h2 data-i18n="contactTitle">Есть идея?<br><span>Создадим её.</span></h2><p class="contact-lead" data-i18n="contactLead">Расскажите о вашем проекте — обсудим архитектуру, задачи и возможные решения.</p></div>
+          <div class="contact-details">
+            <span class="detail-label" data-i18n="phoneLabel">ТЕЛЕФОН / WHATSAPP</span>
+            <a class="phone" href="tel:+998979220332">+998 (97) 922-03-32 ↗</a>
+            <span class="detail-label" data-i18n="architectLabel">ОСНОВАТЕЛЬ И ГЛАВНЫЙ АРХИТЕКТОР</span>
+            <p class="contact-name">Alan</p>
+            <a class="contact-email" href="https://wa.me/998979220332" target="_blank" rel="noopener" data-i18n="whatsapp">Написать в WhatsApp ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="footer-brand" href="#home">AF<span> / ARCH FUTURE</span></a>
+      <p data-i18n="footerTag">THE ARCHITECTURE OF THE FUTURE</p>
+      <span>© <span id="year"></span> ARCH FUTURE</span>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
